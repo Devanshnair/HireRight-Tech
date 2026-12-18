@@ -2,6 +2,8 @@
 
 Automated first-round Software Development Engineer (SDE) screening built on **CallKaro AI** and **Next.js 15**. Conducts natural English, Hindi, and Hinglish screening calls anchored on candidate CVs, handles edge cases, recovers dropped calls with context, and produces structured HR shortlist reports.
 
+![HireRight Tech Landing Page](docs/landing-preview.jpg)
+
 ---
 
 ## Core Capabilities
